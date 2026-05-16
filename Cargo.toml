@@ -1,0 +1,15 @@
+[package]
+name = "tool-retry-policy"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Declarative retry policy for LLM tool calls: per-tool max-attempts, exponential backoff, jitter, retriable-error filter. Returns a sleep duration; you run the call. Zero deps."
+authors = ["Mukunda Rao Katta <mukunda.vjcs6@gmail.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/MukundaKatta/tool-retry-policy"
+homepage = "https://github.com/MukundaKatta/tool-retry-policy"
+documentation = "https://docs.rs/tool-retry-policy"
+readme = "README.md"
+keywords = ["retry", "backoff", "tool", "agent", "policy"]
+categories = ["algorithms", "asynchronous"]
+exclude = [".github/*", "target/*"]
